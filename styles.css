@@ -929,3 +929,34 @@ footer {
     padding: 40px 16px 20px;
   }
 }
+
+.store-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.store-form input,
+.store-form textarea {
+  padding: 14px;
+  background-color: #faf9f7;
+  border: 1px solid #e8e4df;
+  border-radius: 4px;
+  color: #333;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+  transition: border-color 0.3s ease;
+  width: 100%;
+}
+
+.store-form input:focus,
+.store-form textarea:focus {
+  border-color: #b8956a;
+}
+
+.store-form textarea {
+  height: 100px;
+  resize: vertical;
+}
